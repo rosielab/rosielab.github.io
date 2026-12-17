@@ -124,7 +124,7 @@ export default ({
     {
       imageSrc: demetra,
       name: "Demetra Brady",
-      position: "Google DeepMind",
+      position: "Google DeepMind, UK",
       description: (
         <>
           Demetra Brady is a Research Strategist in Responsibility and Safety at
