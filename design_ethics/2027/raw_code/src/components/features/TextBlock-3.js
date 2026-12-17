@@ -11,25 +11,22 @@ const HeadingInfoContainer = tw.div`flex flex-col items-center`;
 const HeadingMinor = tw.p`mt-0 mb-0 font-medium text-gray-600 text-center `;
 
 const Table = tw.table`table-auto text-gray-600 lg:w-2/3 border-collapse`;
-const Th = tw.th`text-left h-8 lg:h-6`
-const Td = tw.td`h-8 lg:h-6 border-solid border-0 border-t border-primary-100 md:border-0`
-
+const Th = tw.th`text-left h-8 lg:h-6`;
+const Td = tw.td`h-8 lg:h-6 border-solid border-0 border-t border-primary-100 md:border-0`;
 
 const SvgDotPattern3 = tw(
-  SvgDotPatternIcon
+  SvgDotPatternIcon,
 )`absolute bottom-0 left-0 opacity-25 text-primary-500 fill-current w-20 lg:w-24`;
 const SvgDotPattern4 = tw(
-  SvgDotPatternIcon
+  SvgDotPatternIcon,
 )`absolute bottom-0 right-0 opacity-25 text-primary-500 fill-current w-20 lg:w-24`;
 
 export default () => {
-
   return (
     <Container>
       <SingleColumn>
-        <HeadingInfoContainer id = "schedule">
+        <HeadingInfoContainer id="schedule">
           <HeadingTitle>Schedule</HeadingTitle>
-          <HeadingMinor>Tentative programme.</HeadingMinor>
           <Table>
             <thead>
               <tr>
