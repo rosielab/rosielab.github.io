@@ -128,7 +128,7 @@ export default ({
         current="2026"
         editions={[
           { label: "2027", href: "/design_ethics/2027/", value: "2027" },
-          { label: "2026", href: "/design_ethics/", value: "2026" },
+          { label: "2026", href: "/design_ethics/2026/", value: "2026" },
         ]}
       />
     </NavLinks>,
