@@ -3,7 +3,11 @@ import tw from "twin.macro";
 import styled from "styled-components";
 import { css } from "styled-components/macro"; //eslint-disable-line
 
-import Header, { NavLinks, PrimaryLink as NavToggle, DesktopNavLinks } from "../headers/light.js";
+import Header, {
+  NavLinks,
+  PrimaryLink as NavToggle,
+  DesktopNavLinks,
+} from "../headers/light.js";
 import { PrimaryButton as PrimaryButtonBase } from "components/misc/Buttons.js";
 
 const SectionLink = styled.a`
@@ -27,12 +31,14 @@ const EditionsMenu = styled.div`
 
 const EditionsItem = styled.a`
   ${tw`block px-4 py-2 text-sm text-gray-800 hover:bg-gray-100 hover:text-primary-500 no-underline`}
-  ${props => props.current && tw`font-bold text-primary-500`}
+  ${(props) => props.current && tw`font-bold text-primary-500`}
 `;
 
 const EditionsDropdown = ({ editions, current }) => (
   <EditionsContainer>
-    <EditionsLabel tabIndex={0} style={linkStyle}>Editions</EditionsLabel>
+    <EditionsLabel tabIndex={0} style={linkStyle}>
+      Editions
+    </EditionsLabel>
     <EditionsMenu>
       {editions.map((edition) => (
         <EditionsItem
@@ -49,7 +55,7 @@ const EditionsDropdown = ({ editions, current }) => (
 
 const StyledHeader = styled(Header)`
   ${tw`pt-8 max-w-none w-full`}
-  ${DesktopNavLinks} ${NavLinks}{
+  ${DesktopNavLinks} ${NavLinks} {
     ${tw`text-gray-100 hover:border-gray-300 hover:text-gray-300`}
   }
   ${NavToggle}.closed {
@@ -60,7 +66,7 @@ const StyledHeader = styled(Header)`
 const linkStyle = {
   margin: "1rem",
   textDecoration: "none",
-  color: 'grey'
+  color: "grey",
 };
 
 const Container = styled.div`
@@ -69,11 +75,12 @@ const Container = styled.div`
 `;
 
 const OpacityOverlay = tw.div`z-10 absolute inset-0 bg-black opacity-75`;
-const PrimaryButton = tw(PrimaryButtonBase)`mt-8 inline-block w-auto tracking-wide text-center py-3 px-8 text-xl no-underline`;
+const PrimaryButton = tw(
+  PrimaryButtonBase,
+)`mt-8 inline-block w-auto tracking-wide text-center py-3 px-8 text-xl no-underline`;
 const HeroContainer = tw.div`z-20 relative px-6 sm:px-8 mx-auto h-full flex flex-col`;
 /*const Content = tw.div`px-4 flex flex-1 flex-col justify-center items-center`;*/
 const Content = tw.div`px-4 flex flex-1 flex-col justify-center items-center`;
-
 
 const Heading = styled.h1`
   ${tw`text-3xl text-center sm:text-4xl lg:text-5xl xl:text-6xl font-black text-gray-100 leading-snug`}
@@ -93,35 +100,30 @@ const Para = styled.h2`
 `;
 
 const SecondaryButton = tw(
-  PrimaryButtonBase
+  PrimaryButtonBase,
 )`inline-block mt-4 tracking-wide text-center py-2 px-6 text-base no-underline bg-gray-100 text-primary-500 hocus:bg-primary-100 hocus:text-gray-100`;
 
 export default ({
   primaryButtonUrl = "https://osf.io/u9fyq/download",
   primaryButtonText = "Download Proceedings",
   buttonRounded = true,
-  }) => {
+}) => {
   const buttonRoundedCss = buttonRounded && tw`rounded-full`;
   const navLinks = [
     <NavLinks key={1}>
-      <SectionLink href="#about"
-      style= {linkStyle}>
+      <SectionLink href="#about" style={linkStyle}>
         About
       </SectionLink>
-      <SectionLink href="#schedule"
-      style= {linkStyle}>
+      <SectionLink href="#schedule" style={linkStyle}>
         Schedule
       </SectionLink>
-      <SectionLink href="#invited"
-      style= {linkStyle}>
+      <SectionLink href="#invited" style={linkStyle}>
         Keynote Speakers
       </SectionLink>
-      <SectionLink href="#cfp"
-      style= {linkStyle}>
+      <SectionLink href="#cfp" style={linkStyle}>
         Call for Papers
       </SectionLink>
-      <SectionLink href="#organizers"
-      style= {linkStyle}>
+      <SectionLink href="#organizers" style={linkStyle}>
         Organizing Committee
       </SectionLink>
       <EditionsDropdown
@@ -134,29 +136,31 @@ export default ({
     </NavLinks>,
   ];
 
-
   return (
     <Container>
       <OpacityOverlay />
       <HeroContainer>
         <StyledHeader links={navLinks} />
         <Content>
-          <Para>
-              July 3rd, 2026, 14:00-17:00
-          </Para>
+          <Para>July 3rd, 2026, 14:00-17:00</Para>
           <Heading>
-              Ethical Design in Human-Robot Interaction: Current State, Challenges, and Future Directions
+            Ethical Design in Human-Robot Interaction: Current State,
+            Challenges, and Future Directions
           </Heading>
           <Para>
-              Workshop at : <a href="https://icsr2026.uk/">ICSR 2026</a>, University of London, UK
+            Workshop at : <a href="https://icsr2026.uk/">ICSR 2026</a>,
+            University of London, UK
           </Para>
           <PrimaryButton as="a" href={primaryButtonUrl} css={buttonRoundedCss}>
-              {primaryButtonText}
+            {primaryButtonText}
           </PrimaryButton>
-          <SecondaryButton as="a" href="https://osf.io/u9fyq" css={buttonRoundedCss}>
-              View on OSF
+          <SecondaryButton
+            as="a"
+            href="https://osf.io/u9fyq"
+            css={buttonRoundedCss}
+          >
+            View on OSF
           </SecondaryButton>
-
         </Content>
       </HeroContainer>
     </Container>

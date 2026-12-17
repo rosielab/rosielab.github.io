@@ -2,11 +2,17 @@ import React from "react";
 import tw from "twin.macro";
 import styled from "styled-components";
 
-import Header, { NavLinks, PrimaryLink as NavToggle, DesktopNavLinks } from "../headers/light.js";
+import Header, {
+  NavLinks,
+  PrimaryLink as NavToggle,
+  DesktopNavLinks,
+} from "../headers/light.js";
+
+import { PrimaryButton as PrimaryButtonBase } from "components/misc/Buttons.js";
 
 const StyledHeader = styled(Header)`
   ${tw`pt-8 max-w-none w-full`}
-  ${DesktopNavLinks} ${NavLinks}{
+  ${DesktopNavLinks} ${NavLinks} {
     ${tw`text-gray-100 hover:border-gray-300 hover:text-gray-300`}
   }
   ${NavToggle}.closed {
@@ -17,7 +23,7 @@ const StyledHeader = styled(Header)`
 const linkStyle = {
   margin: "1rem",
   textDecoration: "none",
-  color: 'grey'
+  color: "grey",
 };
 
 const SectionLink = styled.a`
@@ -41,12 +47,14 @@ const EditionsMenu = styled.div`
 
 const EditionsItem = styled.a`
   ${tw`block px-4 py-2 text-sm text-gray-800 hover:bg-gray-100 hover:text-primary-500 no-underline`}
-  ${props => props.current && tw`font-bold text-primary-500`}
+  ${(props) => props.current && tw`font-bold text-primary-500`}
 `;
 
 const EditionsDropdown = ({ editions, current }) => (
   <EditionsContainer>
-    <EditionsLabel tabIndex={0} style={linkStyle}>Editions</EditionsLabel>
+    <EditionsLabel tabIndex={0} style={linkStyle}>
+      Editions
+    </EditionsLabel>
     <EditionsMenu>
       {editions.map((edition) => (
         <EditionsItem
@@ -67,10 +75,12 @@ const Container = styled.div`
 `;
 
 const OpacityOverlay = tw.div`z-10 absolute inset-0 bg-black opacity-75`;
+const PrimaryButton = tw(
+  PrimaryButtonBase,
+)`mt-8 inline-block w-auto tracking-wide text-center py-3 px-8 text-xl no-underline rounded-full`;
 const HeroContainer = tw.div`z-20 relative px-6 sm:px-8 mx-auto h-full flex flex-col`;
 /*const Content = tw.div`px-4 flex flex-1 flex-col justify-center items-center`;*/
 const Content = tw.div`px-4 flex flex-1 flex-col justify-center items-center`;
-
 
 const Heading = styled.h1`
   ${tw`text-3xl text-center sm:text-4xl lg:text-5xl xl:text-6xl font-black text-gray-100 leading-snug`}
@@ -89,28 +99,25 @@ const Para = styled.h2`
   }
 `;
 
-
 export default () => {
+  const primaryButtonUrl = "https://forms.gle/NqzcFQXSsM7s5Hdi7";
+  const primaryButtonText = "Register for Workshop";
+
   const navLinks = [
     <NavLinks key={1}>
-      <SectionLink href="#about"
-      style= {linkStyle}>
+      <SectionLink href="#about" style={linkStyle}>
         About
       </SectionLink>
-      <SectionLink href="#schedule"
-      style= {linkStyle}>
+      <SectionLink href="#schedule" style={linkStyle}>
         Schedule
       </SectionLink>
-      <SectionLink href="#invited"
-      style= {linkStyle}>
+      <SectionLink href="#invited" style={linkStyle}>
         Panel
       </SectionLink>
-      <SectionLink href="#cfp"
-      style= {linkStyle}>
+      <SectionLink href="#cfp" style={linkStyle}>
         Call for Papers
       </SectionLink>
-      <SectionLink href="#organizers"
-      style= {linkStyle}>
+      <SectionLink href="#organizers" style={linkStyle}>
         Organizing Committee
       </SectionLink>
       <EditionsDropdown
@@ -123,22 +130,25 @@ export default () => {
     </NavLinks>,
   ];
 
-
   return (
     <Container>
       <OpacityOverlay />
       <HeroContainer>
         <StyledHeader links={navLinks} />
         <Content>
-          <Para>
-              Date: TBD
-          </Para>
+          <Para>Date: March 8th, 2027, 9:00-13:00</Para>
           <Heading>
-              Ethical Design in Human-Robot Interaction: Ethical Innovation Across Academia, Industry, and Policy
+            Ethical Design in Human-Robot Interaction: Ethical Innovation Across
+            Academia, Industry, and Policy
           </Heading>
           <Para>
-              Venue: coming soon
+            Workshop at :{" "}
+            <a href="https://humanrobotinteraction.org/2027/">HRI 2027</a>,
+            Santa Clara, CA, USA
           </Para>
+          <PrimaryButton as="a" href={primaryButtonUrl}>
+            {primaryButtonText}
+          </PrimaryButton>
         </Content>
       </HeroContainer>
     </Container>
