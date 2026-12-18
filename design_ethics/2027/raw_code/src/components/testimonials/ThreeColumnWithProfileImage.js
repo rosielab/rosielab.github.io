@@ -70,9 +70,9 @@ export default ({
       imageSrc:
         joel,
       quote:
-        "Joel Currie is a PhD student at the University of Aberdeen. He investigates the cognitive processes involved in human-robot interaction and develops cognitive models for robots, with a specific interest in social abilities such as visual perspective-taking in embodied, face-to-face interactions.",
+        "Joel Currie is a Senior Human-Centric AI Engineer at Cambridge Consultants, he previously completed his PhD at the University of Aberdeen. He investigates the cognitive processes involved in human-robot interaction and develops cognitive models for artifical systems.",
       customerName: "Joel Currie",
-      position: "University of Aberdeen, UK"
+      position: "Cambridge Consultants, UK"
     },
     {
       imageSrc:
