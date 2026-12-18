@@ -31,7 +31,7 @@ const DecoratorBlob2 = styled(SvgDecoratorBlob2)`
 `;
 
 export default ({
-  heading = "Organizing Commitee",
+  heading = "Organizing Committee",
   testimonials = [
     {
       imageSrc:
