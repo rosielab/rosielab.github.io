@@ -136,7 +136,7 @@ export default () => {
       <HeroContainer>
         <StyledHeader links={navLinks} />
         <Content>
-          <Para>Date: March 8th, 2027, 9:00-13:00</Para>
+          <Para>Date: March 8th, 2027 · Time: TBA</Para>
           <Heading>
             Ethical Design in Human-Robot Interaction: Ethical Innovation Across
             Academia, Industry, and Policy

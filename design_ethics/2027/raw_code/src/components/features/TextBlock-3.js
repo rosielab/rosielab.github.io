@@ -27,63 +27,42 @@ export default () => {
       <SingleColumn>
         <HeadingInfoContainer id="schedule">
           <HeadingTitle>Schedule</HeadingTitle>
+          <HeadingMinor>Start time: TBD</HeadingMinor>
           <Table>
             <thead>
               <tr>
-                <Th> Starting time </Th>
-                <Th> Ending time </Th>
                 <Th> Activity </Th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <Td> 09:00 </Td>
-                <Td> 09:10 </Td>
                 <Td> Introduction </Td>
               </tr>
               <tr>
-                <Td> 09:10 </Td>
-                <Td> 09:40 </Td>
                 <Td> Contributed lightning talks and poster session 1 </Td>
               </tr>
               <tr>
-                <Td> 09:40 </Td>
-                <Td> 10:35 </Td>
                 <Td> Panel discussion </Td>
               </tr>
               <tr>
-                <Td> 10:35 </Td>
-                <Td> 10:50 </Td>
                 <Td> Coffee break </Td>
               </tr>
               <tr>
-                <Td> 10:50 </Td>
-                <Td> 11:30 </Td>
                 <Td> Group discussion part 1</Td>
               </tr>
               <tr>
-                <Td> 11:30 </Td>
-                <Td> 11:40 </Td>
                 <Td> Sharing action points from discussion 1 </Td>
               </tr>
               <tr>
-                <Td> 11:40 </Td>
-                <Td> 12:10 </Td>
                 <Td> Contributed lightning talks and poster session 2 </Td>
               </tr>
               <tr>
-                <Td> 12:10 </Td>
-                <Td> 12:40 </Td>
                 <Td> Group discussion part 2</Td>
               </tr>
               <tr>
-                <Td> 12:40 </Td>
-                <Td> 12:50 </Td>
                 <Td> Sharing action points from discussion 2 </Td>
               </tr>
               <tr>
-                <Td> 12:50 </Td>
-                <Td> 13:00 </Td>
                 <Td> Closing </Td>
               </tr>
             </tbody>

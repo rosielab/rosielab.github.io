@@ -132,7 +132,7 @@ export default () => {
                       <b>Camera-ready Deadline:</b> 10 February, 2027
                     </li>
                     <li>
-                      <b>Workshop Day:</b> 8 March, 2027, 9:00-13:00
+                      <b>Workshop Day:</b> 8 March, 2027 (time TBA)
                     </li>
                   </ul>
                 </ListInner>
