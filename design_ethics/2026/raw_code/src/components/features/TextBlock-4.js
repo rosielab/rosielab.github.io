@@ -25,7 +25,7 @@ export default () => {
     <Container>
       <SingleColumn>
         <HeadingInfoContainer id = "schedule">
-          <HeadingTitle>Program Commitee</HeadingTitle>
+          <HeadingTitle>Program Committee</HeadingTitle>
           <Table>
             <tbody>
               TBD
