@@ -11,7 +11,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
 
-  <title>Tokenizing Nonverbal Communication in Salsa Dance</title>
+  <title>CoMPAS3D: A Dataset and Benchmark for Interactive Dance</title>
   <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
   rel="stylesheet">
@@ -39,13 +39,15 @@
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <h1 class="title is-1 publication-title">Salsa as a Nonverbal Embodied Language -- The CoMPAS3D Dataset and Benchmarks</h1>
+            <h1 class="title is-1 publication-title">CoMPAS3D: A Dataset and Benchmark for Interactive Dance</h1>
             <div class="is-size-5 publication-authors">
               <!-- Paper authors -->
-              <span class="author-block">Bermet Burkanova*,</a><sup>1</sup></span>
-                <span class="author-block">Payam Jome Yazdian*,</a><sup>1</sup></span>
+              <span class="author-block">Bermet Burkanova,</a><sup>1</sup></span>
+              <span class="author-block">Yasaman Etesam,</a><sup>1</sup></span>
+                <span class="author-block">Payam Jome Yazdian,</a><sup>1</sup></span>
+                  <span class="author-block">Trinity Evans,</a><sup>1</sup></span>
                   <span class="author-block">Chuxuan Zhang,</a><sup>1</sup></span>
-                    <span class="author-block">Trinity Evans,</a><sup>1</sup></span>
+                      <span class="author-block">Zoe Stanley,</a><sup>1</sup></span>
                       <span class="author-block">
                         <a href="https://chocobearz.github.io/" target="_blank">Paige Tuttösí,</a><sup>1,2</sup></span>
                         <span class="author-block">
@@ -55,7 +57,7 @@
 
                   <div class="is-size-5 publication-authors">
                     <span class="author-block"><sup>1</sup>School of Computing Science, Simon Fraser University, Canada<br><sup>2</sup>Enchanted Tools, France</span>
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>                  </div>
+                </div>
 
                   <!-- Github link -->
                   <span class="link-block">
@@ -81,7 +83,7 @@
 
               <!---Youtube Video link -->
               <span class="link-block">
-                <a href="https://www.youtube.com/watch?v=OLqvUZklj6k" target="_blank"
+                <a href="https://www.youtube.com/watch?v=4EpfMv7AEqU" target="_blank"
                 class="external-link button is-normal is-rounded is-dark">
                 <span class="icon">
                   <i class="fab fa-youtube""></i>
@@ -130,23 +132,41 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            Imagine a humanoid that can safely and creatively dance with a human, adapting to its partner's proficiency,
-             using haptic signaling as a primary form of communication. While today's AI systems excel at text or
-             voice-based interaction with large language models, human communication extends far beyond text-it includes
-             embodied movement, timing, and physical coordination. Modeling coupled interaction between two agents poses
-             a formidable challenge: it is continuous, bidirectionally reactive, and shaped by individual variation. We
-             present CoMPAS3D, the largest and most diverse motion capture dataset of improvised salsa dancing, designed
-             as a challenging testbed for interactive, expressive humanoid AI. The dataset includes 3 hours of
-             leader-follower salsa dances performed by 18 dancers spanning beginner, intermediate, and professional
-             skill levels. For the first time, we provide fine-grained salsa expert annotations, covering over 2,800
-             move segments, including move types, combinations, execution errors and stylistic elements. We draw
-             analogies between partner dance communication and natural language, evaluating CoMPAS3D on two benchmark
-             tasks for synthetic humans that parallel key problems in spoken language and dialogue processing: leader or
-             follower generation with proficiency levels (speaker or listener synthesis), and duet (conversation)
-             generation. Towards a long-term goal of partner dance with humans, we release the dataset, annotations, and
-             code, along with a multitask SalsaAgent model capable of performing all benchmark tasks, alongside
-             additional baselines to encourage research in socially interactive embodied AI and creative, expressive
-             humanoid motion generation. 
+            Socially interactive humanoids aim to interact with humans
+            through their bodies, adapting in real time to a partner’s
+            movement, intent, and abilities. This requires models that
+            understand how bodies move as well as what their movement
+            means. Yet, evaluation frameworks for interactive motion
+            generation do not measure whether a generated reactive motion is valid or appropriate within a shared
+            movement vocabulary. This gap persists for two reasons: existing evaluation
+            frameworks rely on kinematic metrics such as FID and beat
+            alignment that cannot measure this semantic property, and
+            existing improvised interaction datasets lack the fine-grained
+            move annotations to do so. Inspired by computational evaluations on interactive games such
+            as Go or Chess, we propose
+            Salsa, one of the world’s most popular social dances, as an
+            embodied interaction evaluation domain: it is interactive,
+            dyadic, and governed by a move vocabulary and community-
+            validated judging criteria covering timing, musicality, technique, difficulty, partnering,
+            and originality. We present
+            CoMPAS3D, a motion capture dataset of improvised partner
+            salsa dance paired with an evaluation framework covering
+            kinematic quality, two objective metrics (move legibility and
+            proficiency appropriateness), and six real-world competition-
+            based subjective dimensions. The dataset comprises 3 hours
+            of leader-follower improvisation by 18 dancers spanning
+            beginner, intermediate, and professional skill levels, with
+            over 2,800 expert-annotated segments covering move types,
+            execution errors, and stylistic elements. We define three
+            benchmark tasks: move classification, proficiency estimation, and follower generation.
+            Fine-tuned vision-language
+            models achieve good performance on the objective metrics
+            when applied to ground-truth sequences, as well as correlation with subjective expert judgments,
+            suggesting promise as
+            measurement tools. Applied to Duolando and InterGen, our
+            objective metrics suggest a large gap between groundtruth
+            and generated dances. Expert human evaluations across
+            six judging dimensions support this same gap between generated and groundtruth motions.
           </p>
         </div>
       </div>
@@ -270,56 +290,51 @@
 -->
 
 <!-- Paper poster -->
-<!--<section class="hero is-small is-light">
+-<section class="hero is-small is-light">
   <div class="hero-body">
     <div class="container">
       <h2 class="title">Poster</h2>
 
-      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
+      <iframe  src="static/images/CoMPAS3D_poster.png" width="100%" height="550">
           </iframe>
         
       </div>
     </div>
   </section>
-End paper poster -->
+<!-- End paper poster -->
 
 
-<!--BibTex citation 
+<!--BibTex citation -->
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
-      <pre><code>@misc{tuttösí2024mmm,
-        title={Mmm whatcha say? Uncovering distal and proximal context effects in first and second-language word perception using psychophysical reverse correlation}, 
-        author={Paige Tuttösí and H. Henny Yeung and Yue Wang and Fenqi Wang and Guillaume Denis and Jean-Julien Aucouturier and Angelica Lim},
-        year={2024},
-        eprint={2406.05515},
-        archivePrefix={arXiv},
-        primaryClass={cs.SD}
+      <pre><code>@InProceedings{Burkanova_2027_WACV,
+    author    = {Bermet Burkanova and Yasaman Etesam and Payam Jome Yazdian and Trinity Evans and Chuxuan Zhang and Zoe Stanley and Paige Tutt{\"o}s{\'i} and Angelica Lim},
+    title     = {CoMPAS3D: A Dataset and Benchmark for Interactive Dance},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+    year      = {2027}
+
   }</code></pre>
     </div>
 </section>
-End BibTex citation -->
+<!-- End BibTex citation -->
 
-<!-- Youtube video
+<!-- Youtube video -->
 <section class="section">
     <div class="container is-max-desktop content">
-       Paper video. -->
-       <!--
-      <h2 class="title is-3">Title inspiration: Jason Derulo - Whatcha Say</h2>
+      <h2 class="title is-3">CoMPAS3D presentation</h2>
       <div class="columns is-centered has-text-centered">
         <div class="column is-four-fifths">
           
           <div class="publication-video">
-            Youtube embed code here -->
-            <!--
-            <iframe src="https://www.youtube.com/embed/pBI3lc18k8Q" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/watch?v=4EpfMv7AEqU" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
           </div>
         </div>
       </div>
     </div>
   </div>
 </section>
-End youtube video -->
+<!-- End youtube video -->
 
 
   <footer class="footer">
